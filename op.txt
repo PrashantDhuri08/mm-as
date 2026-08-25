@@ -1,0 +1,28 @@
+
+Step 2: Executing User Custom Query...
+
+ Query [User Input Query]  Chandrayaan-3 mission ka main objective kya tha aur Vikram lander ke payloads     
+batao?
+Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+ Rank    Score     Retrieved Chunk Preview (Hindi Context)                                                   
+ #1      0.6369    # भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO): चंद्रयान-3 और भारत का चंद्रमा मिशन               
+
+ #2      0.6337    भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) का चंद्रयान-3 (Chandrayaan-3) मिशन भारत के अंतरिक्ष           इतिहास में एक ऐतिहासिक
+                   उपलब्धि है। 23 अग...                                                                      
+
+╭─────────────────────────────────────────────── RAG Answer ────────────────────────────────────────────────╮
+│ प्रदान किए गए संदर्भ के आधार पर:                                                                           
+      │
+│                                                                                                           │
+│ *   **चंद्रयान-3 मिशन का मुख्य उद्देश्य:**                                                                 
+         │
+│     *   23 अगस्त 2023 को चंद्रमा के दक्षिणी ध्रुव के पास विक्रम लैंडर द्वारा सफलतापूर्वक सॉफ्ट लैंडिंग करना                 ा। इस उपलब्धि के साथ, भारत चंद्रमा के  │
+│ दक्षिणी ध्रुव पर उतरने वाला विश्व का पहला देश बन गया।                                                      
+             │
+│                                                                                                           │
+│ *   **विक्रम लैंडर के पेलोड:**                                                                             
+      │
+│     *   संदर्भ में विक्रम लैंडर के पेलोड के बारे में कोई जानकारी उपलब्ध नहीं है।                           
+                       │
+╰───────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+-----------------------------------------------------------------------------

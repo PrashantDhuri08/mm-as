@@ -1,0 +1,21 @@
+[project]
+name = "megamindz"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Prashant Dhuri", email = "148627279+PrashantDhuri08@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "chromadb>=1.5.9",
+    "google-genai>=2.18.1",
+    "pytest>=9.1.1",
+    "qdrant-client>=1.19.0",
+    "rich>=15.0.0",
+    "sentence-transformers>=6.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
